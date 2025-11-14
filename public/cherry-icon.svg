@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Cherry Icon for Favicon -->
+  <circle cx="100" cy="100" r="95" fill="#DC143C"/>
+  <circle cx="100" cy="105" r="45" fill="#ffffff"/>
+  <path d="M100 60 Q105 50, 110 45 Q115 40, 120 38" stroke="#4CAF50" stroke-width="3" fill="none"/>
+  <ellipse cx="115" cy="42" rx="8" ry="5" fill="#4CAF50"/>
+  <g transform="translate(80, 90)">
+    <path d="M10 15 L20 25 L35 5" stroke="#DC143C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

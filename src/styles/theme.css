@@ -1,0 +1,229 @@
+/* Cherry Color Theme for KarazMed */
+:root {
+  --cherry-primary: #DC143C;
+  --cherry-dark: #A0111F;
+  --cherry-light: #FFB6C1;
+  --cherry-lighter: #FFE4E9;
+  --cherry-gradient-start: #DC143C;
+  --cherry-gradient-end: #8B0000;
+}
+
+/* Custom Bootstrap Button Variants */
+.btn-cherry {
+  background-color: var(--cherry-primary);
+  border-color: var(--cherry-primary);
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-cherry:hover,
+.btn-cherry:focus,
+.btn-cherry:active {
+  background-color: var(--cherry-dark);
+  border-color: var(--cherry-dark);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(220, 20, 60, 0.3);
+}
+
+.btn-outline-cherry {
+  border-color: var(--cherry-primary);
+  color: var(--cherry-primary);
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-cherry:hover,
+.btn-outline-cherry:focus,
+.btn-outline-cherry:active {
+  background-color: var(--cherry-primary);
+  border-color: var(--cherry-primary);
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Text Colors */
+.text-cherry {
+  color: var(--cherry-primary) !important;
+}
+
+.text-cherry-light {
+  color: var(--cherry-light) !important;
+}
+
+/* Background Colors */
+.bg-cherry {
+  background-color: var(--cherry-primary) !important;
+}
+
+.bg-cherry-light {
+  background-color: var(--cherry-lighter) !important;
+}
+
+.bg-cherry-gradient {
+  background: linear-gradient(135deg, var(--cherry-gradient-start) 0%, var(--cherry-gradient-end) 100%);
+}
+
+/* Navigation Styles */
+.navbar-brand {
+  font-size: 1.25rem;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: var(--cherry-dark) !important;
+  transform: scale(1.05);
+}
+
+.nav-link {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--cherry-primary) !important;
+}
+
+.nav-link.active {
+  color: var(--cherry-primary) !important;
+  font-weight: 600;
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30px;
+  height: 3px;
+  background-color: var(--cherry-primary);
+}
+
+/* Hero Section */
+.hero-section {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+}
+
+.min-vh-50 {
+  min-height: 50vh;
+}
+
+/* Cards */
+.feature-card,
+.service-card,
+.product-card,
+.partner-card {
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.feature-card:hover,
+.service-card:hover,
+.product-card:hover,
+.partner-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15) !important;
+  border-color: var(--cherry-light);
+}
+
+.product-card .product-image-wrapper {
+  transition: background-color 0.3s ease;
+}
+
+.product-card:hover .product-image-wrapper {
+  background-color: var(--cherry-light) !important;
+}
+
+/* Title Underline */
+.title-underline {
+  width: 80px;
+  height: 4px;
+  border-radius: 2px;
+}
+
+/* Footer Hover Effects */
+.hover-cherry:hover {
+  color: var(--cherry-light) !important;
+  text-decoration: underline !important;
+}
+
+/* Form Controls */
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--cherry-primary);
+  box-shadow: 0 0 0 0.2rem rgba(220, 20, 60, 0.25);
+}
+
+/* Utility Classes */
+.fw-500 {
+  font-weight: 500;
+}
+
+/* Responsive Spacing */
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    padding-top: 1rem;
+  }
+  
+  .hero-section {
+    min-height: auto;
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+  }
+}
+
+/* Smooth Transitions */
+* {
+  transition-property: background-color, border-color, color, transform;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in-out;
+}
+
+/* Badge Styles */
+.badge {
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+/* Shadow Utilities */
+.shadow-cherry {
+  box-shadow: 0 4px 12px rgba(220, 20, 60, 0.2);
+}
+
+/* Animation for page load */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-enter {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--cherry-primary);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cherry-dark);
+}

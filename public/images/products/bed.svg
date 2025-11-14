@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150">
+  <rect width="150" height="150" fill="#FFE4E9"/>
+  <rect x="40" y="60" width="70" height="45" rx="5" fill="#DC143C" opacity="0.3"/>
+  <line x1="40" y1="68" x2="110" y2="68" stroke="#DC143C" stroke-width="2"/>
+  <line x1="40" y1="97" x2="110" y2="97" stroke="#DC143C" stroke-width="2"/>
+  <text x="75" y="125" font-family="Arial" font-size="10" fill="#DC143C" text-anchor="middle">Hospital Bed</text>
+</svg>

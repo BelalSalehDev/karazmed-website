@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150">
+  <rect width="150" height="150" fill="#FFE4E9"/>
+  <rect x="55" y="45" width="40" height="60" rx="5" fill="#DC143C" opacity="0.3"/>
+  <rect x="63" y="52" width="24" height="20" rx="2" fill="#DC143C" opacity="0.5"/>
+  <circle cx="75" cy="90" r="5" fill="#DC143C" opacity="0.5"/>
+  <text x="75" y="120" font-family="Arial" font-size="10" fill="#DC143C" text-anchor="middle">Infusion Pump</text>
+</svg>

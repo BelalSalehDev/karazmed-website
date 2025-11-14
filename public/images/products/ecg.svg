@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150">
+  <rect width="150" height="150" fill="#FFE4E9"/>
+  <rect x="45" y="50" width="60" height="50" rx="5" fill="#DC143C" opacity="0.3"/>
+  <path d="M55 70 L65 80 L55 90" stroke="#DC143C" stroke-width="2" fill="none"/>
+  <path d="M75 70 L85 80 L75 90" stroke="#DC143C" stroke-width="2" fill="none"/>
+  <text x="75" y="115" font-family="Arial" font-size="10" fill="#DC143C" text-anchor="middle">ECG Machine</text>
+</svg>
