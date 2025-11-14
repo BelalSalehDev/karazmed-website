@@ -23,5 +23,5 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
-  "homepage": "https://belalsaleh.github.io/karazmed-website"
+  "homepage": "https://belalsalehdev.github.io/karazmed-website"
 }
