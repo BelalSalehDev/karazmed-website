@@ -15,7 +15,7 @@ function About() {
         {/* Company Overview */}
         <Row className="mb-5">
           <Col lg={6} className="mb-4 mb-lg-0">
-            <h2 className="h3 fw-bold mb-3">KARAZ MEDICAL EST.</h2>
+            <h2 className="h3 fw-bold mb-3">KARAZ MEDICAL EST</h2>
             <p className="lead text-muted">
               Distribution of Medical supplies and Healthcare products.
             </p>
